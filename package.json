@@ -1,0 +1,20 @@
+{
+  "name": "@adityagirijala-public/nodejs-github-package-example",
+  "version": "1.0.0",
+  "description": "NodeJS GitHub Package Example",
+  "homepage": "https://github.com/adityagirijala-public/nodejs-github-package-example#readme",
+  "bugs": {
+    "url": "https://github.com/adityagirijala-public/nodejs-github-package-example/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adityagirijala-public/nodejs-github-package-example.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "exit 0"
+  }
+}
